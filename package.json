@@ -1,0 +1,27 @@
+{
+  "name": "facebook-personal-profile-automation",
+  "version": "1.0.0",
+  "description": "Sanitized CDP automation workflow for posting to a Facebook personal profile using an existing logged-in browser session.",
+  "type": "module",
+  "main": "scripts/post-facebook-personal-cdp.js",
+  "scripts": {
+    "start:chrome": "bash scripts/start-chromium-headless.sh",
+    "check:chrome": "curl -fsS http://127.0.0.1:9222/json/version",
+    "draft": "node scripts/generate-content.js",
+    "post": "node scripts/post-facebook-personal-cdp.js",
+    "run": "npm run draft && node scripts/post-facebook-personal-cdp.js --text-file=out/next-post.txt",
+    "check:js": "node --check scripts/*.js"
+  },
+  "keywords": [
+    "facebook",
+    "personal-profile",
+    "automation",
+    "ai-agent",
+    "cdp",
+    "chromium"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.3"
+  }
+}
