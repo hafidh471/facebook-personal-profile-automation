@@ -3,5 +3,10 @@ node_modules/
 *.log
 .DS_Store
 out/
+facebook-cookies.json
+*cookies*.json
 facebook-profile*/
 chrome-profile/
+*.pem
+*.key
+*.nem
