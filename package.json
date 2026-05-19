@@ -8,6 +8,7 @@
     "start:chrome": "bash scripts/start-chromium-headless.sh",
     "check:chrome": "curl -fsS http://127.0.0.1:9222/json/version",
     "draft": "node scripts/generate-content.js",
+    "import:cookies": "node scripts/import-facebook-cookies-cdp.js",
     "post": "node scripts/post-facebook-personal-cdp.js",
     "run": "npm run draft && node scripts/post-facebook-personal-cdp.js --text-file=out/next-post.txt",
     "check:js": "node --check scripts/*.js"
